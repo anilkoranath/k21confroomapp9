@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(./venv/Scripts/python.exe -c \"import flask; print\\(flask.__version__\\)\")",
+      "Bash(./venv/Scripts/python.exe app.py)",
+      "Bash(curl -s \"http://127.0.0.1:5000/rooms/1/available-slots?date=2025-07-01\")",
+      "Bash(curl -s -X POST http://127.0.0.1:5000/bookings -H 'Content-Type: application/json' -d '{ *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
